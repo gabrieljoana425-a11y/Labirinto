@@ -331,9 +331,7 @@ fun criarFase4(): GameMap {
         ),
 
         // PORTAL
-        portais = listOf(
-            Portal(480f, 420f, 24f, 2)
-        ),
+        portais = emptyList(),
 
         saida = Saida(0f, 0f, 0f, 0f),
 
