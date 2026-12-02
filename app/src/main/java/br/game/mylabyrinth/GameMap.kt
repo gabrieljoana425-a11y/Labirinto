@@ -307,7 +307,7 @@ fun criarFase4(): GameMap {
 
             // PRIMEIRO CORREDOR
             // A abertura no meio será ocupada pela porta.
-            Parede(160f, 100f, 20f, 60f),
+            Parede(160f, 100f, 20f, 120f),
             Parede(160f, 220f, 20f, 60f),
 
             // SEGUNDO CORREDOR
@@ -331,20 +331,14 @@ fun criarFase4(): GameMap {
         ),
 
         // PORTAL
-        portais = emptyList(),
+        portais = listOf(
+            Portal(480f, 420f, 24f, 2)
+        ),
 
         saida = Saida(0f, 0f, 0f, 0f),
 
         // PORTA INICIALMENTE APONTADA PARA A DIREITA
-        portas = listOf(
-            Porta(
-                x = 160f,
-                y = 160f,
-                largura = 20f,
-                altura = 60f,
-                direcaoInicial = 0f
-            )
-        )
+        portas = emptyList()
     )
 }
 
